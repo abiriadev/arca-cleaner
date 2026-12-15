@@ -1,0 +1,27 @@
+{
+	"_comment": "Copy to config.json and edit. Every key is optional; omitted keys use these defaults. Times are in seconds; ranges are [min, max], \"min-max\" or a single number. Precedence: defaults < config.json < ARCA_* env vars < CLI flags.",
+
+	"browserUrl": "http://localhost:9223",
+	"dataDir": "data",
+
+	"nickname": "YourNickname",
+	"searchBoard": "breaking",
+
+	"pacing": {
+		"listDelay": [45, 90],
+		"pageDelay": [20, 45],
+		"mediaDelay": [1, 3],
+		"breakEvery": 25,
+		"breakLength": [600, 1200],
+		"cooldown": [1500, 2400],
+		"maxSlowdown": 8,
+		"decayAfter": 60
+	},
+
+	"challengeWait": 600,
+	"navTimeout": 90,
+	"viewportWidth": 1300,
+	"allowMissingMedia": false,
+
+	"serve": { "host": "127.0.0.1", "port": 7710 }
+}

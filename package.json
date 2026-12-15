@@ -1,0 +1,27 @@
+{
+	"name": "arca-cleaner",
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"start": "node --disable-warning=ExperimentalWarning src/index.ts",
+		"typecheck": "tsc",
+		"format": "prettier --write src README.md"
+	},
+	"dependencies": {
+		"better-sqlite3": "^13.0.3",
+		"cheerio": "^1.2.0",
+		"puppeteer-core": "^25.12.0"
+	},
+	"devDependencies": {
+		"@types/better-sqlite3": "^9.6.0",
+		"@types/node": "^26.6.4",
+		"prettier": "^3.9.9",
+		"typescript": "^7.0.2"
+	},
+	"private": true,
+	"pnpm": {
+		"onlyBuiltDependencies": [
+			"better-sqlite3"
+		]
+	}
+}
